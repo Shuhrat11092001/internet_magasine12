@@ -1,0 +1,12 @@
+/* Стили для ссылок в карточках товаров */
+.product-link {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    height: 100%;
+}
+
+/* Эти стили нужны, если вы хотите, чтобы при наведении на ссылку менялся цвет текста */
+.product-link:hover .product-title {
+    color: #ff4444; /* Цвет при наведении, можно заменить на ваш основной цвет */
+}
